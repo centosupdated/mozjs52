@@ -12,7 +12,7 @@
 
 Name:           mozjs%{major}
 Version:        52.9.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        SpiderMonkey JavaScript library
 
 License:        MPLv2.0 and MPLv1.1 and BSD and GPLv2+ and GPLv3+ and LGPLv2.1 and LGPLv2.1+ and AFL and ASL 2.0
@@ -189,6 +189,10 @@ ln -s libmozjs-%{major}.so.0 %{buildroot}%{_libdir}/libmozjs-%{major}.so
 %{_includedir}/mozjs-%{major}/
 
 %changelog
+* Mon Feb 10 2020 Kalev Lember <klember@redhat.com> - 52.9.0-2
+- Rebuild for CET notes
+- Resolves: #1657318
+
 * Wed Jul 25 2018 Kalev Lember <klember@redhat.com> - 52.9.0-1
 - Update to 52.9.0
 
